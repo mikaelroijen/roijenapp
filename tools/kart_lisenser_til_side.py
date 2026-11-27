@@ -74,7 +74,7 @@ def side_med_tekster():
 {chr(10).join(deler)}
 
     <footer>
-      <p class="liten">© 2026 Mikael Røijen · <a href="mailto:support@roijenapp.no">support@roijenapp.no</a></p>
+      <p class="liten">© 2026 K5 Klinikken AS – Roijenapp · <a href="mailto:support@roijenapp.no">support@roijenapp.no</a></p>
     </footer>
   </main>
 </body>
