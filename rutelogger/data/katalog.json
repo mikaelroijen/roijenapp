@@ -1,12 +1,12 @@
 {
- "utgave": "2026-10-31",
+ "utgave": "2026-11-30",
  "omrade": "Norden (NO, SE, FI, DK, IS)",
- "osm_data_per": "2026-10-30T21:24:51Z",
+ "osm_data_per": "2026-11-29T21:21:19Z",
  "rutedata": {
   "fil": "rutedata.tar",
   "valhalla": "3.9.1",
   "kilde": "Geofabrik",
-  "bytes": 2054819840
+  "bytes": 2066216960
  },
  "lisens": "Data © OpenStreetMap-bidragsytere, ODbL 1.0",
  "landpakker": {
@@ -14,94 +14,94 @@
    "navn": "Norge",
    "rutedata": {
     "fil": "landpakker/rutedata-NO.tar",
-    "bytes": 515205120,
-    "sha256": "151f657a4344d9806470baba1987caa41fb65b912802e26f752ab270acbcfb51"
+    "bytes": 519198720,
+    "sha256": "b4f00088c320b9d38d16445e33743526c636b27fccd2f2c4d8255668d129a9f5"
    },
    "kart": {
     "fil": "landpakker/kart-NO.pmtiles",
-    "bytes": 1668844426,
-    "sha256": "deb4fb99c5f3a8440e2f8237111f30e6da9b89a06ff2bf53dc5b83adab334a48"
+    "bytes": 1671229160,
+    "sha256": "a9ba16e87c5929af5cc040487f28bc3f0f11cba1d70cde2615d516fac2e19c4e"
    },
    "adresser": {
     "fil": "landpakker/adresser-NO.sqlite",
-    "bytes": 83148800,
-    "sha256": "79eeceb7959ae3197ae5c63a68f11513d92bef25b9672dd8e0afd970cc7e3714"
+    "bytes": 83161088,
+    "sha256": "fd12817212369cfefc1b7f699caaa7f171fb0dc303b33cfed808f40766f329a1"
    }
   },
   "SE": {
    "navn": "Sverige",
    "rutedata": {
     "fil": "landpakker/rutedata-SE.tar",
-    "bytes": 725739520,
-    "sha256": "cb4e7eb3d7cd8cbf8bf40d7d31fcac9546a49da9a1297476f82ead3580338107"
+    "bytes": 727121920,
+    "sha256": "24fb20d5cc4a88576a1582bc86f2fc010416acc8dca0c72f6aa0fdbe8975da3e"
    },
    "kart": {
     "fil": "landpakker/kart-SE.pmtiles",
-    "bytes": 1391224770,
-    "sha256": "7c6fab6b48d02f244f0e6db25fed8cf63171de10a614213659f880bc6547e65f"
+    "bytes": 1542072211,
+    "sha256": "f37cb25c94fd820804813b583b109940a7ba3118f188281eba8ccf1da7f46680"
    },
    "adresser": {
     "fil": "landpakker/adresser-SE.sqlite",
-    "bytes": 36573184,
-    "sha256": "1166349a46bc9ebfd6e2a2696133bc67675c84626b260972c8dcfc6b1e2cb484"
+    "bytes": 36630528,
+    "sha256": "1c9d8a0eda191250ba0d32a9d80ee672425ecaa4b87bd2a19676baee2d406035"
    }
   },
   "FI": {
    "navn": "Finland",
    "rutedata": {
     "fil": "landpakker/rutedata-FI.tar",
-    "bytes": 570828800,
-    "sha256": "6cfb7c4e3cbd00af932396ae2ca2579cfc66f7fed1930ebf2790845f5881e07a"
+    "bytes": 575764480,
+    "sha256": "47b0da223b4c8d91ef57b0e96381a9e4d96606e85268a99786bc06d87961b7f6"
    },
    "kart": {
     "fil": "landpakker/kart-FI.pmtiles",
-    "bytes": 1012584929,
-    "sha256": "dce80154177a9828ed74cac204d1e1050365b116ccb705c449de956796a443eb"
+    "bytes": 1020409449,
+    "sha256": "b5e842c1bce0ae7dfef9deefce7d391a77a09fa0c6896de33f9cf8168eaad057"
    },
    "adresser": {
     "fil": "landpakker/adresser-FI.sqlite",
-    "bytes": 65515520,
-    "sha256": "7295995609133209082acb6b3aa4a7abd2525accac25a6f5b9be6bd2d038d271"
+    "bytes": 65544192,
+    "sha256": "2ee210c27a49c29160702a2a77bd7b08144aedca50be4e9835e1a46ff3097a72"
    }
   },
   "DK": {
    "navn": "Danmark",
    "rutedata": {
     "fil": "landpakker/rutedata-DK.tar",
-    "bytes": 391249920,
-    "sha256": "1da1f37703495405687b2209f80fd89351ea476cbe8b47a72c2883294f65ae8f"
+    "bytes": 392622080,
+    "sha256": "077b1685db153bdd8ea3914849d1bc71f79d4e558853c8d9241c2e7aa7e1002a"
    },
    "kart": {
     "fil": "landpakker/kart-DK.pmtiles",
-    "bytes": 294096568,
-    "sha256": "64ea2621870b38a773c1e4b323f8c052422a7cfc7b6aa08852c504fcb3257fcc"
+    "bytes": 294752407,
+    "sha256": "24f6e9a0c639b80299b24622f08007283c539a4ca903dde55c00799108108f0d"
    },
    "adresser": {
     "fil": "landpakker/adresser-DK.sqlite",
-    "bytes": 63909888,
-    "sha256": "0c4ebc1996620c4d0c14be6ec0b9ce60ac9652a92ad08eefd63c8eff88f7a71d"
+    "bytes": 63926272,
+    "sha256": "2bec376d5482f8ac767020fb9c91fd4880a652c63dc544972dd2f4ad6a85b5ab"
    }
   },
   "IS": {
    "navn": "Island",
    "rutedata": {
     "fil": "landpakker/rutedata-IS.tar",
-    "bytes": 30638080,
-    "sha256": "55f4e56549f3eede87470d4f80360705dec2bc8738500f79400444e5ef3794a9"
+    "bytes": 30801920,
+    "sha256": "2cdf70e387322dbd30fd8015bbf6ba943a9b0411bf4517164c3222151bde60e1"
    },
    "kart": {
     "fil": "landpakker/kart-IS.pmtiles",
-    "bytes": 152395772,
-    "sha256": "b3a35679dcc353dfae2acb6d4bb6de841559989f8e16c65e951d4b7b24a23077"
+    "bytes": 152540270,
+    "sha256": "39c1f5c239b96232d4307accf37a147ff313f0e28566302b7facb9fad21a951e"
    },
    "adresser": {
     "fil": "landpakker/adresser-IS.sqlite",
-    "bytes": 4898816,
-    "sha256": "045c79d00636cbe97815a1dc1e464d9fd866ce4103bef4af2e59e244843c89ef"
+    "bytes": 4902912,
+    "sha256": "12243faf1a1a5600d27fd6e01ffd79aeb87f7f4677f87480b6cad2b33f2d4e4e"
    }
   }
  },
  "speil": [
-  "https://github.com/mikaelroijen/roijenapp/releases/download/data-2026-10-31/"
+  "https://github.com/mikaelroijen/roijenapp/releases/download/data-2026-11-30/"
  ]
 }
