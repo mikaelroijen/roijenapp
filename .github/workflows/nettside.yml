@@ -74,6 +74,8 @@ jobs:
         run: |
           mkdir _site
           git archive HEAD | tar -x -C _site
+          # Landpakkesiden: utgave, adresse og størrelser lages fra katalog.json (tools/landpakker_til_side.py)
+          python3 tools/landpakker_til_side.py _site/rutelogger/data || echo "::warning::Landpakkesiden ble ikke oppdatert fra katalog.json"
           rm -rf _site/.github _site/tools
           if ls data/*.json >/dev/null 2>&1; then
             mkdir -p _site/data

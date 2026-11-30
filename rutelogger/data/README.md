@@ -1,8 +1,10 @@
 # RuteLogger – landpakker (rutedata og kart uten nett)
 
+<!-- KATALOG:utgave -->
 Utgave **2026-11-30**. OpenStreetMap-data per 2026-11-29T21:21:19Z.
 Filene ligger som GitHub-utgaven `data-2026-11-30`:
 https://github.com/mikaelroijen/roijenapp/releases/tag/data-2026-11-30
+<!-- /KATALOG:utgave -->
 
 ## Lisens
 Inneholder informasjon fra OpenStreetMap (© OpenStreetMap-bidragsytere), som er gjort tilgjengelig
@@ -13,6 +15,7 @@ Kartfilene er utsnitt av Protomaps' kartfliser (OpenStreetMap og Natural Earth).
 Øvrige lisenser for kartet uten nett: https://roijenapp.no/rutelogger/kreditering/#kart-uten-nett
 
 ## Filer per land
+<!-- KATALOG:tabell -->
 | Land | Rutedata | Bytes | Kart | Bytes | Adressesøk | Bytes |
 |---|---|---|---|---|---|---|
 | NO | rutedata-NO.tar | 519 198 720 | kart-NO.pmtiles | 1 671 229 160 | adresser-NO.sqlite | 83 161 088 |
@@ -20,6 +23,7 @@ Kartfilene er utsnitt av Protomaps' kartfliser (OpenStreetMap og Natural Earth).
 | FI | rutedata-FI.tar | 575 764 480 | kart-FI.pmtiles | 1 020 409 449 | adresser-FI.sqlite | 65 544 192 |
 | DK | rutedata-DK.tar | 392 622 080 | kart-DK.pmtiles | 294 752 407 | adresser-DK.sqlite | 63 926 272 |
 | IS | rutedata-IS.tar | 30 801 920 | kart-IS.pmtiles | 152 540 270 | adresser-IS.sqlite | 4 902 912 |
+<!-- /KATALOG:tabell -->
 
 SHA-256 for hver fil står i katalogen appen leser (`katalog.json`).
 
