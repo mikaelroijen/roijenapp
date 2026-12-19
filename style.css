@@ -195,3 +195,6 @@ pre.lisens.lang { max-height: none; }
   font-size: 0.95rem;
 }
 .under-arbeid p { margin: 0; }
+
+/* Grunnprinsippet på forsiden (19. des 2026) */
+.prinsipp h2 { font-size: 1.35rem; color: var(--rav); }
